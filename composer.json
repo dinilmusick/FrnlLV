@@ -1,35 +1,26 @@
 {
-  "name": "ultrst-armada/frnllv",
-  "description": "FrnlLV semantic frontend state runtime for Laravel (Blade/Inertia/Livewire)",
-  "type": "library",
-  "license": "MIT",
-  "autoload": {
-    "psr-4": {
-      "FrnlLV\\": "src/"
-    }
-  },
-  "require": {
-    "php": ">=8.2",
-    "illuminate/support": "^11.0|^12.0",
-    "illuminate/view": "^11.0|^12.0",
-    "ultrst-armada/gutlv": "^0.1"
-  },
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/GutLV"
-    }
-  ],
-  "extra": {
-    "branch-alias": {
-      "dev-main": "0.1.x-dev"
+    "name": "ultrst-armada/frnllv",
+    "description": "ULTRST-Armada Frontend Layer for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ultrst-armada/gutlv": "dev-main",
+        "ultrst-armada/krnllv": "dev-main"
     },
-    "laravel": {
-      "providers": [
-        "FrnlLV\\FrnlLVServiceProvider"
-      ]
-    }
-  },
-  "minimum-stability": "dev",
-  "prefer-stable": true
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "FrnlLV\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FrnlLV\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
